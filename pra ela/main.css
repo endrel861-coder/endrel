@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    width:100%;
+    overflow-x:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:700px;
+    padding:30px;
+}
+
+h1{
+    font-size:clamp(2rem, 7vw, 3.5rem);
+}
+
+.texto{
+    font-size:clamp(1rem, 4vw, 1.3rem);
+}
+
+.contagem{
+    font-size:clamp(2rem, 8vw, 4rem);
+}
+
+.botoes{
+    display:none;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+
+button{
+    min-width:140px;
+    padding:15px 25px;
+    font-size:1rem;
+}
+
+#final{
+    font-size:clamp(1.3rem, 5vw, 2rem);
+}@media (max-width: 480px){
+
+    .card{
+        padding:20px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .texto{
+        font-size:0.95rem;
+        line-height:1.6;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .botoes{
+        flex-direction:column;
+    }
+}
